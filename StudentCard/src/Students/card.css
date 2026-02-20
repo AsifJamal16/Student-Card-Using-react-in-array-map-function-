@@ -1,0 +1,65 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #111;
+}
+h1{
+  text-align: center;
+  color: white;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  font-size: 40px;
+}
+.container{
+  background-color: #333;
+  width: 90%;
+  margin-left: 5%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  border-radius: 12px;
+  
+}
+.userCard{
+  height: 400px;
+  margin-left: 20px;
+  width: 300px;
+  border: 1px solid gray;
+  background-color: #555;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+img{
+  height: 200px;
+  width: 200px;
+  margin-left: 50px;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+.studentname{
+  text-align: center;
+  margin-top: 10px;
+  color: white;
+}
+h2{
+  margin-left: 10px;
+  color: white;
+}
+button{
+  height: 30px;
+  width: 100px;
+  margin-left: 100px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bolder;
+}
+button:disabled{
+  background-color: green;
+  cursor: not-allowed;
+}
